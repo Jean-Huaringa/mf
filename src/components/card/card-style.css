@@ -1,0 +1,41 @@
+.card {
+    width: 100%;
+    height: 100%;
+    max-width: 460px;
+    max-height: 460px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #BFB1B1;
+    padding: 20px;
+    border-radius: 20px;
+    transition: 300ms background-color;
+}
+
+.card:hover {
+    background-color: #F3B0B0;
+}
+
+.card:hover i{
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+
+.card i {
+    transition: 500ms color, 500ms text-shadow;
+    color: #2A2A2A;
+}
+
+.card.active {
+    background-color: #F3B0B0;
+}
+
+.card.active i {
+    color: #ffffff;
+}
+
+.card  i.active {
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
