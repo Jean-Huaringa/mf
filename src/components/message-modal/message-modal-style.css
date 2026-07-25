@@ -1,0 +1,69 @@
+
+.message-modal {
+    max-width: 400px;
+    padding: 30px 40px;
+    border-radius: 10px;
+    background-color: #FFF5F5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 23px;
+    position: relative;
+    top: -100px;
+    animation: modalSlideDown 300ms ease-out forwards;
+}
+
+@keyframes modalSlideDown {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(20px);
+    }
+}
+
+
+.message-modal .info{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+}
+
+
+.message-modal input {
+    width: 100%;
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: 1px solid #F3B0B0;
+}
+
+.message-modal .buttons {
+    justify-content: center;
+    display: grid;
+    gap: 10px;
+}
+
+
+.message-modal .buttons button {
+    width: 100px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    background-color: #FFEAEA;
+    color: #464646;
+    font-weight: 700;
+    font-size: 16px;
+    transition: 400ms all;
+}
+
+.message-modal .buttons button:hover {
+    color: white;
+    background-color: #F3B0B0;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}

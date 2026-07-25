@@ -1,7 +1,7 @@
 import "./password-modal-style.css";
 import { useState } from "react";
 
-export function PasswordModal({ isOpen, password, onClose, onSuccess }) {
+export function PasswordModal({ isOpen, password, description, onClose, onSuccess }) {
   const [inputPassword, setInputPassword] = useState("");
 
   if (!isOpen) return null;
@@ -21,11 +21,14 @@ export function PasswordModal({ isOpen, password, onClose, onSuccess }) {
   }
 
   return (
-    <div className="overlay">
-      <div className="modal">
+    <div className="overlay" onClick={handleClose}>
+      <div
+        className="password-modal"
+        onClick={(e) => e.stopPropagation()}
+      >
         <div className="info">
           <h2>Ingrese contraseña</h2>
-          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam recusandae aliquid ullam quas reiciendis mollitia temporibus nihil non veritatis, corporis dolore, delectus nemo numquam fugiat adipisci quod odio amet quaerat?</p>
+          <p>{description}</p>
         </div>
 
         <input
@@ -38,8 +41,8 @@ export function PasswordModal({ isOpen, password, onClose, onSuccess }) {
         />
 
         <div className="buttons">
-          <button onClick={verifyPassword}>Aceptar</button>
           <button onClick={handleClose}>Cancelar</button>
+          <button onClick={verifyPassword}>Aceptar</button>
         </div>
       </div>
     </div>

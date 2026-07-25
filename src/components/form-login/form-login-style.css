@@ -1,0 +1,42 @@
+.form-login{
+    max-width: 300px;
+    margin: 10px auto;
+    background-color: #FFF5F5;
+    padding: 20px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 15px;
+    color: #656565;
+}
+
+.form-login *{
+    color: #656565;
+}
+
+.form-login h2{
+    text-align: center;
+}
+
+.form-login .body{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.cont-input input {
+    width: 100%;
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: 1px solid #F3B0B0;
+}
+
+
+.form-login button{
+    margin: 0 15px;
+    padding: 6px 15px;
+    border-radius: 5px;
+    background-color: #FFEAEA;
+    color: #464646;
+}

@@ -1,0 +1,41 @@
+.final-panel {
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 10px;
+    width: 70vw;
+    max-width: 1200px;
+}
+
+.final-panel h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.logout-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    margin: 18px 5px 0;
+    padding: 9px 10px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease, color 0.2s ease;
+    background-color: #BFB1B1;
+    margin-bottom: 10px;
+}
+
+.logout-btn i {
+    font-size: 18px;
+    transition: 500ms color, 500ms text-shadow;
+    color: #2A2A2A;
+}
+
+.logout-btn:hover{
+    transform: translateX(-3px);
+}
+
+.logout-btn:hover i{
+    color: #ffffff;
+}
